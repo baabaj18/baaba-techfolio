@@ -1,0 +1,59 @@
+
+/* General styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ff;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    background-color: #06acbf;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Website sections */
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Headings */
+
+h2 {
+    color: #06acbf;
+}
+
+/* Button */
+
+button {
+    background-color: #06acbf;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    background-color: #06acbf;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
